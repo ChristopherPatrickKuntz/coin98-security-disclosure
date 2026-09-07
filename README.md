@@ -3,7 +3,9 @@
 **Classification**: Public Disclosure — Coordinated Period Elapsed
 **Researcher**: Christopher Patrick Kuntz
 **Date**: March 2026
-**Status**: Submitted to HackenProof — public disclosure (90-day period elapsed)
+**Status**: Public disclosure; submitted to HackenProof on 2026-03-05
+
+**Documentation updated**: 2026-09-07. No newer vendor outcome is recorded in this README.
 
 ---
 
@@ -106,4 +108,4 @@ All findings derived from **static analysis** of publicly distributed software p
 
 ---
 
-*This repository is private and shared only with authorized parties for coordinated disclosure purposes.*
+*This repository is a public record of the coordinated disclosure.*
